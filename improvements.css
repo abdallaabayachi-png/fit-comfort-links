@@ -1,0 +1,46 @@
+/* خط موحد */
+.platform, .platform *, .platforms, .platforms * {
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif !important;
+}
+
+/* وضوح كلمة Fit */
+.logo-window svg text {
+  paint-order: stroke;
+  stroke: rgba(0,0,0,.6);
+  stroke-width: 3px;
+}
+
+/* تباين النصوص الفرعية */
+.shop-copy span, .shop-copy small, .shop-copy p, main p, header p {
+  color: #f1dcc6 !important;
+  opacity: 1 !important;
+}
+
+/* أزرار اللغة داخل إنستغرام وفيسبوك */
+.platform a {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid rgba(232,184,145,.55);
+  border-radius: 999px;
+  background: rgba(232,184,145,.1);
+  color: #f6dcc3;
+  font-weight: 600;
+  text-decoration: none;
+}
+.platform a:hover { background: #e8b891; color: #2a1a12; }
+
+/* Company website و Wholesale & contact */
+a.utility, .utility a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 1px solid rgba(232,184,145,.5);
+  border-radius: 12px;
+  color: #f6dcc3;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.utility:hover, .utility a:hover { background: rgba(232,184,145,.18); }
+
+a:focus-visible, button:focus-visible { outline: 3px solid #f2c9a6; outline-offset: 3px; }
